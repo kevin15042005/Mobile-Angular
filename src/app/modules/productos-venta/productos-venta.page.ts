@@ -36,7 +36,7 @@ export class ProductoVentaPage implements OnInit {
   }
   eliminarProductos(id: number) {
     this.listaProductos = this.listaProductos.filter(producto => producto.id !== id); 
-
+this.productoServices.delete(id);
   }
   ngOnInit() {
     this.listaProductos = this.productoServices.getProduct();

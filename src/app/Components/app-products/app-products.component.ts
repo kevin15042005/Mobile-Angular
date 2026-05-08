@@ -38,9 +38,9 @@ export class AppProductsComponent {
 
   agregarProductos() {
     const producto: Product = {
-      id: 1,
+      id: Date.now(),
       title: this.nombre,
-      price: this.precio,
+      price: Number(this.precio),
       description: this.descripcion,
       category: this.categoria,
       image: this.urlImagen,
@@ -53,8 +53,18 @@ export class AppProductsComponent {
     this.productoNuevo = producto;
     console.log(this.productoNuevo)
     this.eventoMensaje.emit(this.productoNuevo)
+    this.limpiarCampos();
   }
-
+limpiarCampos() {
+  this.nombre = "";
+  this.precio = 0;       
+  this.descripcion = "";
+  this.categoria = "";
+  this.urlImagen = "";
+  this.puntuacion = 0;    
+  
+  this.catPersonas = 0;  
+}
   enviarMensaje() {
     this.eventoMensaje.emit(this.productoNuevo)
   }
