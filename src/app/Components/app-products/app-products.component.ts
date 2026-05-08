@@ -6,7 +6,8 @@ import { FormsModule } from '@angular/forms';
   selector: 'app-app-products',
   templateUrl: './app-products.component.html',
   styleUrls: ['./app-products.component.scss'],
-  imports: [FormsModule,IonicModule]
+  imports: [FormsModule,IonicModule],
+  standalone: true
 })
 
 export class AppProductsComponent {
@@ -18,12 +19,12 @@ export class AppProductsComponent {
   categoria: string = ""
   urlImagen: string = ""
   puntuacion: number = 0
-  catPersonas: string = ""
+  catPersonas: number = 0
   mensaje: string = ""
   productoNuevo: Product = {
     id: 0,
     title: "",
-    price: "0",
+    price: 0,
     description: "",
     category: "",
     image: "",
@@ -33,13 +34,13 @@ export class AppProductsComponent {
     }
 
   }
-  @Output() eventoMensaje = new EventEmitter<Product>
+  @Output() eventoMensaje = new EventEmitter<Product>();
 
   agregarProductos() {
     const producto: Product = {
       id: 1,
       title: this.nombre,
-      price: this.precio.toString(),
+      price: this.precio,
       description: this.descripcion,
       category: this.categoria,
       image: this.urlImagen,

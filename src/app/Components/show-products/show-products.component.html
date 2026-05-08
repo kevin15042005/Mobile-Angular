@@ -1,3 +1,32 @@
-<p>
-  show-products works!
-</p>
+<div *ngFor="let producto of productosComponent">
+  <ion-card>
+    <img alt="Montañas" [src]="producto.image" />
+    <ion-card-header>
+      <ion-card-title>
+        {{ producto.title }}
+      </ion-card-title>
+      <ion-card-subtitle>
+        {{ producto.price }}
+      </ion-card-subtitle>
+    </ion-card-header>
+    <ion-card-content>
+      <strong>Categoria:</strong>
+      {{ producto.category }}
+      <br />
+      <strong>Descripcion:</strong>
+      {{ producto.description }}
+      <br />
+      <ion-label>Calificacion:</ion-label>
+      <ion-text>
+        {{ producto.ratings.rate }}
+      </ion-text>
+      <br />
+      <strong>Reseñas:</strong>
+      {{ producto.ratings.count }}
+      <br />
+      <ion-button *ngIf="mostrarBoton" (click)="eliminarProducto(producto.id)">
+        {{ textoBoton }}
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+</div>

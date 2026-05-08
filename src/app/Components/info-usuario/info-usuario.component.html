@@ -1,3 +1,39 @@
-<p>
-  info-usuario works!
-</p>
+<div>
+  <ion-img [src]="rute" style="width: 70px; height: 50px;" alt="Descripcion de la imagen"></ion-img>
+  <ion-item>
+    <ion-label>Nombre</ion-label>
+    <ion-input [value]="nombre" placeholder="Ingrese su nombre"></ion-input>
+  </ion-item>
+   <ion-item>
+    <ion-label>Dirrecion</ion-label>
+    <ion-input [value]="direccion" placeholder="Ingrese su direccion"></ion-input>
+  </ion-item>
+   <ion-item>
+    <ion-label>Telefono</ion-label>
+    <ion-input [value]="telefono" placeholder="Ingrese su telefono"></ion-input>
+  </ion-item>
+   <ion-item>
+    <ion-label>Fecha_Nacimiento</ion-label>
+    <ion-input [value]="fecha_nacimiento" placeholder="Ingrese su fecha de nacimiento"></ion-input>
+  </ion-item>
+
+  <ion-input [(ngModel)]="texto" placeholder="Ingrese un texto"></ion-input>
+  <ion-button (click)="prueba()">Prueba Campo</ion-button>
+  
+<!---Se coloca una condicional en caso de que no se muestre-->
+  <ion-item *ngIf="validador;else BloqueElse">
+    <ion-text>Este texto se visualzia si es verdadero</ion-text>
+  </ion-item>
+  <ng-template #BloqueElse>
+Este texto no se muestra
+  </ng-template>
+<!---Se trae la lista para recorrer el id item es la variable por default  de lista ; let i reocrre i desde el indice 1--->
+  <div>
+    <div *ngFor="let item of lista; let i = index">
+      <ion-label>{{item.id}}</ion-label>
+            <ion-label>{{item.nombre}}</ion-label>
+
+    </div>
+  </div>
+
+</div>

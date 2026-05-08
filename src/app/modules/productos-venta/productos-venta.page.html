@@ -1,0 +1,17 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Productos Venta</ion-title>
+  </ion-toolbar>
+</ion-header>
+<ion-content [fullscreen]="true">
+  <app-app-products (eventoMensaje)="recibirMensaje($event)">
+  </app-app-products>
+  <br />
+  <app-show-products
+    [productosComponent]="listaProductos"
+    [mostrarBoton]="true"
+    textoBoton="Eliminar"
+    (eventoEliminar)="eliminarProductos($event)"
+  >
+  </app-show-products>
+</ion-content>

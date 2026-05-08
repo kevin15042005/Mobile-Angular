@@ -1,3 +1,43 @@
-<p>
-  entregas works!
-</p>
+<ion-item>
+  <ion-label>Nombre del destinatario</ion-label>
+
+  <ion-input
+    [disabled]="bloqueado"
+    [value]="nombre"
+    placeholder="Ingrese su nombre">
+  </ion-input>
+</ion-item>
+
+<ion-item>
+  <ion-label>Direccion destinatario</ion-label>
+
+  <ion-input
+    [disabled]="bloqueado"
+    [value]="direccion"
+    placeholder="Ingrese su direccion">
+  </ion-input>
+</ion-item>
+
+<ion-item>
+  <ion-label>Telefono destinatario</ion-label>
+
+  <ion-input
+    [disabled]="bloqueado"
+    [value]="telefono"
+    placeholder="Ingrese su telefono">
+  </ion-input>
+</ion-item>
+
+<ion-item>
+  <ion-label>Ciudad destinatario</ion-label>
+
+  <ion-input
+    [disabled]="bloqueado"
+    [value]="ciudad"
+    placeholder="Ingrese su ciudad">
+  </ion-input>
+</ion-item>
+
+<ion-button (click)="bloquear()">
+  Bloquear / Desbloquear
+</ion-button>

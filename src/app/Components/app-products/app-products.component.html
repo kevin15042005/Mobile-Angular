@@ -4,23 +4,23 @@
 </ion-item>
 <ion-item>
   <ion-label>Precio</ion-label>
-  <ion-input [(ngModel)]="precio" ></ion-input>
+  <ion-input  type="number" [(ngModel)]="precio" ></ion-input>
 </ion-item>
 <ion-item>
   <ion-label>Descripcion</ion-label>
-  <ion-input [ngModel]="descripcion" ></ion-input>
+  <ion-input [(ngModel)]="descripcion" ></ion-input>
 </ion-item>
 <ion-item>
   <ion-label>Imagen</ion-label>
-  <ion-input [ngModel]="urlImagen" ></ion-input>
+  <ion-input [(ngModel)]="urlImagen" ></ion-input>
 </ion-item>
 <ion-item>
   <ion-label>Puntuacion</ion-label>
-  <ion-input [(ngModel)]="puntuacion" ></ion-input>
+  <ion-input type="number" [(ngModel)]="puntuacion" ></ion-input>
 </ion-item>
 <ion-item>
   <ion-label>Cantidad De Personas</ion-label>
-  <ion-input [(ngModel)]="catPersonas"></ion-input>
+  <ion-input type="number" [(ngModel)]="catPersonas"></ion-input>
 </ion-item>
 <ion-button (click)="agregarProductos()">Agregar Producto</ion-button>
 <ion-button (click)="enviarMensaje()">Enviar Mensaje</ion-button>

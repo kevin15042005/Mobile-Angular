@@ -1,0 +1,15 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title> Pagina </ion-title>
+  </ion-toolbar>
+</ion-header>
+<ion-content [fullscreen]="true">
+  <p>Pagina</p>
+  <div style="background-color: lightgray; padding: 10px">
+    <p>Contenido de la página</p>
+    <app-info-usuario></app-info-usuario>
+    <app-show-products [productosComponent]="listaProductos">
+    </app-show-products>
+    <app-entregas></app-entregas>
+  </div>
+</ion-content>
