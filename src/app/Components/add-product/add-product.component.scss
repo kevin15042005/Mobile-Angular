@@ -19,7 +19,7 @@ ion-item {
 
 ion-label {
 	min-width: 120px;
-	margin-right: 12px;
+	margin-right: 20px;
 	font-weight: 500;
 	color: #333;
 }
@@ -40,7 +40,7 @@ ion-button {
 }
 
 ion-item, ion-button {
-	max-width: 550px;
+	max-width: 750px;
 	margin-left: auto;
 	margin-right: auto;
 	display: block;
@@ -49,3 +49,4 @@ ion-item, ion-button {
 ion-button {
 	margin-top: 20px;
 }
+

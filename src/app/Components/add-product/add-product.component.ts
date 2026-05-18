@@ -1,7 +1,7 @@
 import { Component, EventEmitter, Output } from '@angular/core';
 import { IonItem, IonInput, IonLabel, IonButton } from '@ionic/angular/standalone';
 import { FormsModule } from '@angular/forms';
-import { Product } from 'src/app/data/interfaces/product';
+import { Product } from 'src/app/Data/interface/product';
 import { empty } from 'rxjs';
 
 @Component({

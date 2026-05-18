@@ -2,6 +2,7 @@ import { Component, EventEmitter, Output } from '@angular/core';
 import { Product } from 'src/app/Data/interface/product';
 import { IonicModule} from '@ionic/angular';
 import { FormsModule } from '@angular/forms';
+import { ProductService } from 'src/app/Data/services/product-service';
 @Component({
   selector: 'app-app-products',
   templateUrl: './app-products.component.html',
@@ -11,6 +12,9 @@ import { FormsModule } from '@angular/forms';
 })
 
 export class AppProductsComponent {
+
+  constructor(private productService: ProductService){}
+
 
 
   nombre: string = ""
@@ -28,7 +32,7 @@ export class AppProductsComponent {
     description: "",
     category: "",
     image: "",
-    ratings: {
+    rating: {
       rate: 0,
       count: 0
     }
@@ -44,13 +48,14 @@ export class AppProductsComponent {
       description: this.descripcion,
       category: this.categoria,
       image: this.urlImagen,
-      ratings: {
+      rating: {
         rate: Number(this.puntuacion),
         count: Number(this.catPersonas)
       }
     }
 
     this.productoNuevo = producto;
+    this.productService.push(producto)
     console.log(this.productoNuevo)
     this.eventoMensaje.emit(this.productoNuevo)
     this.limpiarCampos();

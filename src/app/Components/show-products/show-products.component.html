@@ -18,11 +18,11 @@
       <br />
       <ion-label>Calificacion:</ion-label>
       <ion-text>
-        {{ producto.ratings.rate }}
+        {{ producto.rating?.rate}}
       </ion-text>
       <br />
       <strong>Reseñas:</strong>
-      {{ producto.ratings.count }}
+      {{ producto.rating?.count }}
       <br />
       <ion-button *ngIf="mostrarBoton" (click)="eliminarProducto(producto.id)">
         {{ textoBoton }}
